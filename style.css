@@ -1,0 +1,376 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  font-family: Arial, sans-serif;
+  line-height: 1.5;
+  background-color: #ffffff;
+}
+
+.container {
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+/* Header */
+.header {
+  background: white;
+  padding: 20px;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0);
+}
+
+.logo {
+  display: block;
+}
+
+.logo img {
+  width: 35px;
+  height: 35px;
+  display: inline;
+  margin-right: 1px;
+  border-radius: 0%;
+  margin-top: 20px;
+  margin-left: 10px;
+}
+
+.logo span {
+  font-size: 33px;
+  font-weight: bold;
+  color: #271b4d;
+  vertical-align: middle;
+}
+
+.logo p{
+ font-size: 16px;
+  color: #271b4d;
+  vertical-align: middle;
+  margin-top: auto;
+  margin-left: 21px;
+  font-weight:510;
+}
+
+.tranparente{
+  background-color: #1f2937;
+}
+
+/* Hero Section */
+.hero {
+  background: linear-gradient(rgba(255, 255, 255, 0), rgba(225, 225, 255, 0)), url('img/banner-topo.jpg');
+  background-size: cover;
+  background-position: center;
+  padding: 60px 20px;
+  width: 100%;
+  text-align: center;
+  display: flex;
+  justify-content: center;
+  min-height: 100vh;
+  align-items: center;
+   margin-top: -150px;
+}
+
+.hero-content {
+  margin-bottom: 40px;
+  background-color: #ffffff63;
+  padding: 40px 60px;
+  border-radius: 15px;
+  border: 1px solid rgba(255, 255, 255, 0);
+  box-shadow: 0 10px 30px rgba(82, 1, 114, 0.582);
+  max-width: 900px;
+  width: 90%;
+  display: block;
+}
+
+.hero h1 {
+  font-size: 2.8rem;
+  font-weight: 800;
+  color: #532455;
+  margin: 0 0 20px 0;
+  line-height: 1.2;
+  text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.1);
+}
+
+.hero p {
+  font-size: 1.25rem;
+  color: #6c6579;
+  margin-bottom: 35px;
+  line-height: 1.5;
+  font-weight: 500;
+ }
+
+.cta-button {
+  background: #532455;
+  color: white;
+  padding: 10px 30px;
+  text-decoration: none;
+  font-size: 1rem;
+  font-weight: 400;
+  border-radius: 8px;
+  display: inline-block;
+  box-shadow: 0 5px 15px rgba(131, 96, 195, 0.35);
+  transition: all 0.3s ease;
+  letter-spacing: 0.5px;
+  border: 2px solid #532455;
+}
+
+.cta-button:hover {
+background: #6a3980;
+transform: translateY(-2px);
+box-shadow: 0 8px 20px rgba(131, 96, 195, 0.5);
+}
+
+/* Services Section */
+.services-section {
+  padding: 80px 20px;
+  background: white;
+}
+
+.services-section h2 {
+  text-align: center;
+  font-size: 36px;
+  color: rgb(83, 36, 85);
+  margin: 0 0 50px 0;
+}
+
+.services-list {
+  padding: 0;
+  max-width: 800px;
+  margin: 0 auto 50px auto;
+}
+
+.services-list li {
+  padding: 25px;
+  color: rgb(83, 36, 85);
+}
+
+.services-list li strong {
+  color: #7637b1;
+}
+
+.services-image {
+  text-align: center;
+}
+
+.services-gallery {
+  display: block;
+  text-align: center;
+}
+
+.services-gallery img {
+  width: 150px;
+  height: 250px;
+  border-radius: 10px;
+  box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+  display: inline;
+}
+
+/* About Section */
+.about-section {
+  background: #602d75;
+  padding: 100px 30px;
+  text-align: center;
+  color: white;
+}
+
+.about-content p {
+  font-size: 100px;
+  margin: 0 0 30px 0;
+  font-weight: bold;
+}
+
+.social-icons {
+  display: block;
+}
+
+.social-icons a {
+  display: inline;
+  margin: 0 15px;
+  font-size: 18px;
+  font-weight: bold;
+  text-decoration: none;
+  color: white;
+  padding: 10px 20px;
+  background: rgba(255, 255, 255, 0.2);
+  border-radius: 5px;
+}
+
+.social-icons a:hover {
+  background: rgba(255, 255, 255, 0.3);
+}
+
+.social-icons img{
+  width: 50px;
+  margin: 15px;
+}
+
+/* Brands Section */
+.brands-section {
+ background-color: #ffffff;
+  padding: 30px;
+  border-radius: 8px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  text-align: center;
+  font-weight: bold;
+  color: #1f2937;
+}
+
+.brands-section h3 {
+  font-size: 30px;
+  color: #1f2937;
+  margin: 0 0 40px 0;
+}
+
+.brands-grid{
+ display: grid;
+  grid-template-columns: repeat(4, 1fr); /* 4 colunas */
+  gap: 20px; /* espaço entre os itens */
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 20px 0;
+}
+
+.brand-item:nth-child(odd) {
+  top: -10px;
+}
+
+.brand-item:nth-child(even) {
+  top: 10px;
+}
+
+.brand-logo {
+  font-size: 18px;
+  font-weight: bold;
+  color: #602d75;
+  text-align: center;
+  min-width: 100px;
+}
+
+/* Footer About */
+.footer-about {
+  background: #602d75;
+  padding: 60px 20px;
+  text-align: center;
+  color: white;
+}
+
+.footer-content p {
+  font-size: 24px;
+  margin: 0 0 30px 0;
+  font-weight: bold;
+}
+
+/* Location Section */
+.location-section {
+  padding: 80px 20px;
+  background: white;
+  text-align: center;
+}
+
+.location-section h3 {
+  font-size: 30px;
+  color: #1f2937;
+  margin: 0 0 20px 0;
+}
+
+.map-container {
+  max-width: 800px;
+  margin: 0 auto;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 5px 20px rgba(0,0,0,0.15);
+}
+
+/* Footer */
+.footer {
+  background: #602d75;
+  color: white;
+  padding: 40px 20px 0 20px;
+}
+
+.footer-content {
+  display: block;
+  text-align: center;
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.footer-info {
+  display: block;
+  margin-bottom: 30px;
+}
+
+.footer-info h3 {
+  font-size: 24px;
+  margin: 0 0 15px 0;
+  color: white;
+}
+
+.footer-info p {
+  margin: 8px 0;
+  font-size: 16px;
+  color: #e5e7eb;
+}
+
+.footer-social {
+  display: block;
+  margin-bottom: 30px;
+}
+
+.footer-social h4 {
+  font-size: 18px;
+  margin: 0 0 15px 0;
+  color: white;
+}
+
+.social-links {
+  display: block;
+}
+
+.social-links a {
+  display: inline;
+  margin: 0 10px;
+  color: white;
+  text-decoration: none;
+  font-size: 16px;
+  padding: 8px 15px;
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 5px;
+}
+
+.social-links a:hover {
+  background: rgba(255, 255, 255, 0.2);
+}
+
+.footer-bottom {
+  border-top: 1px solid rgba(255, 255, 255, 0.2);
+  padding: 20px 0;
+  text-align: center;
+  margin-top: 20px;
+}
+
+.footer-bottom p {
+  margin: 0;
+  font-size: 14px;
+  color: #d1d5db;
+}
+
+/* Responsive adjustments */
+.hero h1 {
+  font-size: 36px;
+}
+
+.services-list {
+  padding: 0 10px;
+}
+
+.brand-item {
+  margin: 10px;
+}
+
+.about-content p,
+.footer-content p {
+  font-size: 20px;
+}
